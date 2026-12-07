@@ -126,13 +126,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Support](https://developer.americanexpress.com/support)
 - [Changelog](https://developer.americanexpress.com/documentation/whats-new)
 - [Blog](https://americanexpress.io/)
+- [Security](https://www.americanexpress.com/en-us/security/?inav=en_us_menu_rewards_benefits_benefits_and_offers_security)
 - [Terms of service](https://www.americanexpress.com/us/legal-disclosures/website-rules-and-regulations.html?inav=footer_Terms_of_Use)
 - [Privacy policy](https://www.americanexpress.com/us/legal-disclosures/online-privacy-statement.html)
 - [GitHub](https://github.com/americanexpress)
 
 ## API Evangelist rating
 
-**Kin Score 18.9** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 18.9** — emerging · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
@@ -166,6 +167,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
 
 **Regulatory alignment 21.3** — Banking & Open Finance
 
